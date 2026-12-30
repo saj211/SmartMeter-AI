@@ -70,3 +70,11 @@ res["incentive"] = {
 print(json.dumps(res, ensure_ascii=False, indent=2, default=float))
 with open("results.json", "w", encoding="utf-8") as fh:
     json.dump(res, fh, ensure_ascii=False, indent=2, default=float)
+
+# 7) rolling-origin backtest and 80% interval coverage
+from app.analytics import backtest  # noqa: E402
+
+res["backtest"] = backtest(df)
+print(json.dumps(res["backtest"], indent=2))
+with open("results.json", "w", encoding="utf-8") as fh:
+    json.dump(res, fh, ensure_ascii=False, indent=2, default=float)

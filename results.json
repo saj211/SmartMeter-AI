@@ -57,5 +57,39 @@
       "share_rewarded": 0.27828546562228024,
       "total": 114903853.81233598
     }
+  },
+  "backtest": {
+    "folds": [
+      {
+        "train_months": 18,
+        "model_mape": 16.505814008706263,
+        "seasonal_naive_mape": 14.395343240815853,
+        "coverage80": 68.35185185185185
+      },
+      {
+        "train_months": 24,
+        "model_mape": 14.177730137031372,
+        "seasonal_naive_mape": 16.062415383183815,
+        "coverage80": 74.0
+      },
+      {
+        "train_months": 30,
+        "model_mape": 12.013253396059941,
+        "seasonal_naive_mape": 14.099245417233575,
+        "coverage80": 79.77777777777779
+      }
+    ],
+    "by_type": {
+      "agricultural": 14.17,
+      "commercial": 14.02,
+      "residential": 14.26
+    },
+    "by_region": {
+      "hot1": 14.99,
+      "hot2": 13.99,
+      "hot3": 14.13,
+      "hot4": 14.09,
+      "normal": 14.17
+    }
   }
 }

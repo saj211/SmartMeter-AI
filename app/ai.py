@@ -147,3 +147,9 @@ def reward(kwh, baseline, pattern, anomaly=False):
     out["reason"] = "پاداش بر اساس صرفه‌جویی تأییدشده" if out["reward"] else \
         "کاهش قبض خود بیشتر از سود شبکه است"
     return out
+
+
+def is_anomaly(kwh, baseline) -> bool:
+    """The threshold rule that beat Isolation Forest in evaluate.py."""
+    return bool(np.isfinite(baseline) and baseline > 0 and kwh > 0
+                and abs(np.log(kwh / baseline)) > 0.5)

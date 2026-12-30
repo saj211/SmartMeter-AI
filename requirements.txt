@@ -1,7 +1,10 @@
 fastapi
-uvicorn
+uvicorn[standard]
 numpy
 pandas
 scikit-learn
 httpx
 pytest
+reportlab
+arabic-reshaper
+python-bidi
