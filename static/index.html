@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#081522">
+  <title>کنتور هوشمند | مدیریت انرژی</title>
+  <link rel="preconnect" href="/static/fonts/">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <form id="auth" class="auth-shell" hidden>
+    <div class="auth-brand"><span class="brand-mark">ϟ</span><div><strong>Smart Meter</strong><small>مدیریت هوشمند انرژی</small></div></div>
+    <h1>به سامانه خوش آمدید</h1><p class="muted">برای مشاهده و مدیریت مصرف انرژی وارد حساب خود شوید.</p>
+    <label for="user">نام کاربری</label><input id="user" placeholder="نام کاربری" autocomplete="username" required>
+    <label for="pass">گذرواژه</label><input id="pass" type="password" placeholder="حداقل ۸ نویسه" autocomplete="current-password" required>
+    <button value="login" class="primary-btn">ورود به سامانه</button>
+    <button value="register" class="secondary-btn">ثبت‌نام مشترک جدید</button>
+    <div class="auth-foot">پایش دقیق‌تر، مصرف هوشمندانه‌تر <span>✦</span></div>
+  </form>
+  <div id="app" hidden>
+    <aside id="nav" class="sidebar" aria-label="منوی اصلی"></aside>
+    <main class="main-shell">
+      <header class="topbar">
+        <div class="heading-group"><span class="eyebrow">SMART ENERGY PLATFORM</span><h1 id="title">داشبورد</h1></div>
+        <div class="top-actions"><select id="meter" aria-label="انتخاب کنتور"></select><button id="themeToggle" class="icon-btn" type="button" aria-label="تغییر پوسته" title="تغییر پوسته">◐</button><span id="userBadge" class="user-badge">کاربر</span></div>
+      </header>
+      <div id="page" class="page-content"></div>
+      <footer class="app-footer"><span>Smart Meter</span><span>سامانه پایش و تحلیل مصرف انرژی</span></footer>
+    </main>
+  </div>
+  <div id="msg" class="toast" role="status" aria-live="polite" hidden></div>
+  <script src="/static/vendor/chart.umd.min.js"></script>
+  <script src="/static/app.js"></script>
+</body></html>

@@ -1,0 +1,2 @@
+admin     username: admin  password: 3x0euXODYCoj
+customer  username: zahra  password: 548A-uiUXJrq
